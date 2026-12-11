@@ -1,0 +1,18 @@
+# Game files - never commit
+*.iso
+*.cso
+*.DNS
+EBOOT.BIN
+BOOT.BIN
+PARAM.SFO
+ICON0.PNG
+*.pkg
+
+# Release files - these go in Releases, not the repository
+*.xdelta
+*.exe
+patch.bat
+*.zip
+
+# Saves
+SAVEDATA/
