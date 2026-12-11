@@ -6,6 +6,10 @@ The game and everything in it belong to Enterbrain / KADOKAWA and DINGO Inc.
 This patch is free. If you paid for it, someone scammed you.
 Please don't share pre-patched copies of the game.
 
+## Download
+
+**[Download the patch from the Releases page](https://github.com/Amogoosed/PhotoKano-PSP-EN/releases)**
+
 ## What's translated
 
 - All story and event dialogue, choices and the backlog
@@ -25,14 +29,14 @@ Please don't share pre-patched copies of the game.
 2. **Windows:** nothing else. The patcher is included.
    **Mac / Linux:** the xdelta3 command-line tool.
 
-## What's in the zip
+## What's in the download
 
 | File | What it is |
 |---|---|
 | `patch.bat` | drag-and-drop patcher for Windows |
 | `xdelta3.exe` | xdelta 3.1.0 (64-bit), used by patch.bat |
 | `PhotoKano_EN.xdelta` | the patch itself |
-| `README.md` | this file |
+| `README.txt` | the readme |
 
 ## How to apply
 
