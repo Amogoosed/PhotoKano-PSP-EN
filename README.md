@@ -1,5 +1,4 @@
-PhotoKano (PSP) - English Fan Translation
-==========================================
+# PhotoKano (PSP) - English Fan Translation
 
 An unofficial English translation patch for PhotoKano (ULJS00378, Japan).
 The game and everything in it belong to Enterbrain / KADOKAWA and DINGO Inc.
@@ -7,103 +6,104 @@ The game and everything in it belong to Enterbrain / KADOKAWA and DINGO Inc.
 This patch is free. If you paid for it, someone scammed you.
 Please don't share pre-patched copies of the game.
 
+## What's translated
 
-WHAT'S TRANSLATED
------------------
 - All story and event dialogue, choices and the backlog
 - Menus, the map, the calendar, the camera and Photo Session screens
 - Event Replay, Config, the save and load screens, hints and system messages
 - Title logo, notice screen and the XMB game title and icon
 
+## What you need
 
-WHAT YOU NEED
--------------
 1. Your own dump of the Japanese UMD as an .iso file.
    It must be an untouched dump with this MD5:
 
-     Original ISO MD5:  509E9C41A915CB220DE249852974F810
+   | | MD5 |
+   |---|---|
+   | Original ISO | `509E9C41A915CB220DE249852974F810` |
 
-2. Windows: nothing else. The patcher is included.
-   Mac / Linux: the xdelta3 command-line tool.
+2. **Windows:** nothing else. The patcher is included.
+   **Mac / Linux:** the xdelta3 command-line tool.
 
+## What's in the zip
 
-WHAT'S IN THE ZIP
------------------
-  patch.bat            - drag-and-drop patcher for Windows
-  xdelta3.exe          - xdelta 3.1.0 (64-bit), used by patch.bat
-  PhotoKano_EN.xdelta  - the patch itself
-  README.txt           - this file
+| File | What it is |
+|---|---|
+| `patch.bat` | drag-and-drop patcher for Windows |
+| `xdelta3.exe` | xdelta 3.1.0 (64-bit), used by patch.bat |
+| `PhotoKano_EN.xdelta` | the patch itself |
+| `README.md` | this file |
 
+## How to apply
 
-HOW TO APPLY
-------------
-Windows (easiest):
-  1. Unzip everything into one folder.
-  2. Drag your original PhotoKano .iso onto patch.bat.
-  3. Wait until it says "Done!". It checks your ISO first, patches it,
-     then checks the result.
-  4. PhotoKano_EN.iso is created in the same folder as your original ISO.
-     Your original ISO is not changed.
+### Windows (easiest)
 
-Other patchers (xdelta UI, Delta Patcher, online xdelta patchers):
-  Patch:       PhotoKano_EN.xdelta
-  Source file: your original PhotoKano .iso
-  Output file: a new name, e.g. PhotoKano_EN.iso
+1. Unzip everything into one folder.
+2. Drag your original PhotoKano .iso onto `patch.bat`.
+3. Wait until it says "Done!". It checks your ISO first, patches it, then checks the result.
+4. `PhotoKano_EN.iso` is created in the same folder as your original ISO.
+   Your original ISO is not changed.
 
-xdelta3 (command line, Mac / Linux):
-  xdelta3 -d -s "PhotoKano (Japan).iso" PhotoKano_EN.xdelta PhotoKano_EN.iso
+### Other patchers (xdelta UI, Delta Patcher, online xdelta patchers)
+
+- **Patch:** `PhotoKano_EN.xdelta`
+- **Source file:** your original PhotoKano .iso
+- **Output file:** a new name, e.g. `PhotoKano_EN.iso`
+
+### xdelta3 (command line, Mac / Linux)
+
+```
+xdelta3 -d -s "PhotoKano (Japan).iso" PhotoKano_EN.xdelta PhotoKano_EN.iso
+```
 
 If you used another patcher, check the result. The patched ISO should
 have this MD5 (patch.bat checks this for you):
 
-     Patched ISO MD5:   4F63D8491F3C911E3C7F74F17B6FAD0E
+| | MD5 |
+|---|---|
+| Patched ISO | `4F63D8491F3C911E3C7F74F17B6FAD0E` |
 
 If the patcher fails or the MD5 doesn't match, your original dump is
 different (wrong region, a modified or compressed dump, etc.). Re-dump
 your UMD as a plain .iso and try again.
 
+## Playing
 
-PLAYING
--------
-- Real PSP: copy PhotoKano_EN.iso to ms0:/ISO/ and run it with custom
+- **Real PSP:** copy `PhotoKano_EN.iso` to `ms0:/ISO/` and run it with custom
   firmware (tested on a real PSP with ARK CFW).
-- PPSSPP: open PhotoKano_EN.iso as usual.
+- **PPSSPP:** open `PhotoKano_EN.iso` as usual.
 
-Saves: the patch uses the same game ID as the Japanese release
+**Saves:** the patch uses the same game ID as the Japanese release
 (ULJS00378), so your existing saves should load.
 
+## Translation notes
 
-TRANSLATION NOTES
------------------
 - The player's name: the game still uses the name you enter at the start.
   The default surname is shown in Japanese (前田) unless you change it.
 - A very small number of lines were reworded to stay within the character limits.
   Don't worry, most of suggestive dialogues, story and routes are unchanged.
 
+## Known issues
 
-KNOWN ISSUES
-------------
 - The day counter on the calendar reads "1 Day" instead of "Day 1". The
   number is drawn by the game's code at a fixed spot, so it can't be moved
   with a graphics edit.
 - If you spot a typo, untranslated text or a crash, please report it with
   a screenshot and where it happened.
 
+## Technical changes (for the curious)
 
-TECHNICAL CHANGES (for the curious)
------------------------------------
-- DATA1.DNS: translated scripts and re-made graphics (rebuilt CPK,
+- **DATA1.DNS:** translated scripts and re-made graphics (rebuilt CPK,
   re-encrypted).
-- EBOOT.BIN: translated system text, plus small code fixes:
+- **EBOOT.BIN:** translated system text, plus small code fixes:
   - an extra splash screen
   - nameplate spacing for English names
   - the backlog highlight box: it no longer drifts away from its line
     after multi-line entries
-- PARAM.SFO / ICON0.PNG: English XMB title and icon.
+- **PARAM.SFO / ICON0.PNG:** English XMB title and icon.
 
+## Credits
 
-CREDITS
--------
 Translation, graphics and testing: Amogoose_
 
 xdelta3 by Joshua MacDonald, GPL license.
