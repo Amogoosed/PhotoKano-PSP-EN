@@ -65,7 +65,7 @@ have this MD5 (patch.bat checks this for you):
 
 | | MD5 |
 |---|---|
-| Patched ISO | `AB2E5F784BE5C04112CC4386D1D25CAD` |
+| Patched ISO | `E600F4E88852D411F1C889EC635A5839` |
 
 If the patcher fails or the MD5 doesn't match, your original dump is
 different (wrong region, a modified or compressed dump, etc.). Re-dump
