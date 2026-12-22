@@ -116,13 +116,14 @@ Don't delete your normal saves.
 ## Use of AI (LLM)
 
 This patch was partly made with the help of an LLM. It was
-used for much of the translation and the tools behind the patch.
+used for much of the translation, some of the graphics and the tools behind the patch.
 
 I edited the rest of the translation by hand (especially brought back the
-suggestive dialogues), translated the song lyrics, made the graphic edits
-myself and tested the game on a real PSP. I haven't checked every line
-against the Japanese script, so some lines may still be wrong or sound
-unnatural. If you find one, please report.
+suggestive dialogues), translated the song lyrics and tested the game on a real PSP.
+I haven't checked every single line against the Japanese script, so some lines may
+still be wrong or sound unnatural. If you find one, please report.
+
+Checked for now: Haruka - Kanon - Nonoka - Tomoe
 
 ## Credits
 
