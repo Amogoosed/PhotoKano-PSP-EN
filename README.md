@@ -65,7 +65,7 @@ have this MD5 (patch.bat checks this for you):
 
 | | MD5 |
 |---|---|
-| Patched ISO | `E600F4E88852D411F1C889EC635A5839` |
+| Patched ISO | `B3FC55F9B2C2E8285BDA2173CD528353` |
 
 If the patcher fails or the MD5 doesn't match, your original dump is
 different (wrong region, a modified or compressed dump, etc.). Re-dump
@@ -79,6 +79,12 @@ your UMD as a plain .iso and try again.
 
 **Saves:** the patch uses the same game ID as the Japanese release
 (ULJS00378), so your existing saves should load.
+
+**Installed game data:** if you installed the game data to your memory stick
+from the Japanese game or an older version of this patch, the game may keep
+loading the old text. Delete the PhotoKano install data
+(`ms0:/PSP/SAVEDATA/ULJS00378INSTALL`) and install it again.
+Don't delete your normal saves.
 
 ## Translation notes
 
@@ -104,7 +110,19 @@ your UMD as a plain .iso and try again.
   - nameplate spacing for English names
   - the backlog highlight box: it no longer drifts away from its line
     after multi-line entries
+  - smaller text in the backlog, so long lines fit on the screen
 - **PARAM.SFO / ICON0.PNG:** English XMB title and icon.
+
+## Use of AI (LLM)
+
+This patch was partly made with the help of an LLM. It was
+used for much of the translation and the tools behind the patch.
+
+I edited the rest of the translation by hand (especially brought back the
+suggestive dialogues), translated the song lyrics, made the graphic edits
+myself and tested the game on a real PSP. I haven't checked every line
+against the Japanese script, so some lines may still be wrong or sound
+unnatural. If you find one, please report.
 
 ## Credits
 
